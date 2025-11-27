@@ -1,6 +1,0 @@
-GitRepo: https://github.com/dell/helm-charts.git
-GitSubdirectory: charts/csi-unity
-GitHubRelease: true
-Vendor: Dell
-DisplayName: Dell CSI Unity
-ReleaseName: unity

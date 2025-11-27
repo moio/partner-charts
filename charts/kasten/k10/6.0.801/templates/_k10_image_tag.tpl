@@ -1,1 +1,0 @@
-{{- define "k10.imageTag" -}}6.0.8{{- end -}}

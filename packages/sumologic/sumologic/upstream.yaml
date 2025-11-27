@@ -1,6 +1,0 @@
-HelmRepo: https://sumologic.github.io/sumologic-kubernetes-collection
-HelmChart: sumologic
-Vendor: SumoLogic
-DisplayName: Sumo Logic
-ChartMetadata:
-  kubeVersion: '>=1.18-0'

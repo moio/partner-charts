@@ -1,5 +1,0 @@
-GitRepo: https://github.com/dell/helm-charts.git
-GitSubdirectory: charts/csi-powermax
-GitHubRelease: true
-Vendor: Dell
-DisplayName: Dell CSI PowerMax

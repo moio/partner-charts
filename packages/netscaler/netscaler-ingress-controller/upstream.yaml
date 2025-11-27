@@ -1,4 +1,0 @@
-DisplayName: NetScaler Ingress Controller
-HelmChart: netscaler-ingress-controller
-HelmRepo: https://netscaler.github.io/netscaler-helm-charts
-Vendor: NetScaler

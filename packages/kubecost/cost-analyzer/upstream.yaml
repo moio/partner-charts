@@ -1,4 +1,0 @@
-HelmRepo: https://kubecost.github.io/cost-analyzer
-HelmChart: cost-analyzer 
-Vendor: Kubecost
-DisplayName: Kubecost

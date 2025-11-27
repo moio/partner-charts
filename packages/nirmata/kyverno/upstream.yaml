@@ -1,4 +1,0 @@
-HelmRepo: https://nirmata.github.io/kyverno-charts
-HelmChart: kyverno
-Vendor: Nirmata
-DisplayName: Nirmata Kyverno

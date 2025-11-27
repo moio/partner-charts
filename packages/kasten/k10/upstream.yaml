@@ -1,9 +1,0 @@
-HelmRepo: https://charts.kasten.io
-HelmChart: k10
-Vendor: Veeam
-DisplayName: Kasten
-PackageVersion: 01
-Fetch: newer
-ChartMetadata:
-  kubeVersion: '>= 1.17.0-0'
-  icon: https://kastenmarketplace.s3.us-west-2.amazonaws.com/veeam-kasten-logo-square_white_bg.png

@@ -1,7 +1,0 @@
-GitRepo: https://github.com/codefresh-io/venona.git
-GitSubDirectory: charts/cf-runtime
-GitHubRelease: true
-Vendor: Codefresh
-DisplayName: Codefresh
-ChartMetadata:
-  kubeVersion: '>=1.18-0'

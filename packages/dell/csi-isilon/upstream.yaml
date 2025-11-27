@@ -1,6 +1,0 @@
-GitRepo: https://github.com/dell/helm-charts.git
-GitSubdirectory: charts/csi-isilon
-GitHubRelease: true
-Vendor: Dell
-DisplayName: Dell CSI PowerScale
-ReleaseName: isilon

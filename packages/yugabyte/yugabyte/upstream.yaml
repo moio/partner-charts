@@ -1,6 +1,0 @@
-HelmRepo: https://charts.yugabyte.com
-HelmChart: yugabyte
-Vendor: Yugabyte
-DisplayName: YugabyteDB
-ChartMetadata:
-  kubeVersion: '>=1.18-0'

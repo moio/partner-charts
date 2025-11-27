@@ -1,7 +1,0 @@
-GitRepo: https://github.com/dell/helm-charts.git
-GitSubdirectory: charts/csi-vxflexos
-GitHubRelease: true
-Vendor: Dell
-DisplayName: Dell CSI PowerFlex
-ReleaseName: vxflexos
-Namespace: vxflexos

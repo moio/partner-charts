@@ -1,4 +1,0 @@
-DisplayName: NetScaler GSLB Controller
-HelmChart: netscaler-gslb-controller
-HelmRepo: https://netscaler.github.io/netscaler-helm-charts
-Vendor: NetScaler

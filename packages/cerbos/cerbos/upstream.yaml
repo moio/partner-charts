@@ -1,6 +1,0 @@
-HelmRepo: https://download.cerbos.dev/helm-charts
-HelmChart: cerbos
-Vendor: Cerbos
-DisplayName: Cerbos
-ChartMetadata:
-  icon: https://download.cerbos.dev/helm-charts/cerbie.png

@@ -1,6 +1,0 @@
-dependencies:
-- name: crate-operator-crds
-  repository: file://../crate-operator-crds
-  version: 2.39.0
-digest: sha256:a93ac45e35694d7e1f5eaf9ef8007495e086591cb647ed5bf27881d6385b6393
-generated: "2024-05-22T09:22:58.388083858Z"

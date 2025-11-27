@@ -1,2 +1,0 @@
-CLUSTER_TYPE: "k8s" # CLUSTER_TYPE - docker or k8s
-imageTag: "5.0"

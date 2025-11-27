@@ -1,4 +1,0 @@
-HelmRepo: https://btp-charts-stable.s3.amazonaws.com/charts
-HelmChart: chronicle
-Vendor: Paravela
-DisplayName: Chronicle
